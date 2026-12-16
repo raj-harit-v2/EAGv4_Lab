@@ -1,0 +1,1100 @@
+[
+ {
+  "name": "real-01",
+  "note": "first 10 real stories",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50784883,
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "domain": "tencent.ai",
+    "points": 578,
+    "comments": 218,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "domain": "hatchery.build",
+    "points": 499,
+    "comments": 152,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783703,
+    "title": "LLM UI Smells and How to Avoid Them",
+    "domain": "gist.github.com",
+    "points": 441,
+    "comments": 193,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780836,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "domain": "microsoft.ai",
+    "points": 387,
+    "comments": 118,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783316,
+    "title": "Local models are good enough now",
+    "domain": "potluria.com",
+    "points": 414,
+    "comments": 347,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785139,
+    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "domain": "cactuscompute.com",
+    "points": 36,
+    "comments": 9,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50784182,
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "domain": "twitter.com",
+    "points": 275,
+    "comments": 147,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785466,
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "domain": "blog.google",
+    "points": 53,
+    "comments": 12,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785564,
+    "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+    "domain": "opsh.dev",
+    "points": 17,
+    "comments": 10,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781297,
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "domain": "github.com",
+    "points": 376,
+    "comments": 122,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "real-02",
+  "note": "stories 6-15",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50785139,
+    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "domain": "cactuscompute.com",
+    "points": 36,
+    "comments": 9,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50784182,
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "domain": "twitter.com",
+    "points": 275,
+    "comments": 147,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785466,
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "domain": "blog.google",
+    "points": 53,
+    "comments": 12,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785564,
+    "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+    "domain": "opsh.dev",
+    "points": 17,
+    "comments": 10,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781297,
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "domain": "github.com",
+    "points": 376,
+    "comments": 122,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781892,
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "domain": "tldrdailynews.com",
+    "points": 266,
+    "comments": 126,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785772,
+    "title": "How fast can you break an elliptic curve?",
+    "domain": "ecdlp.live",
+    "points": 113,
+    "comments": 29,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781605,
+    "title": "Minisign 2 Is Here",
+    "domain": "00f.net",
+    "points": 180,
+    "comments": 20,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785118,
+    "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+    "domain": "theregister.com",
+    "points": 75,
+    "comments": 28,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50776982,
+    "title": "The need for at least a third mobile OS option",
+    "domain": "ovalerio.net",
+    "points": 421,
+    "comments": 372,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "real-03",
+  "note": "last 10 real stories",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50785772,
+    "title": "How fast can you break an elliptic curve?",
+    "domain": "ecdlp.live",
+    "points": 113,
+    "comments": 29,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781605,
+    "title": "Minisign 2 Is Here",
+    "domain": "00f.net",
+    "points": 180,
+    "comments": 20,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785118,
+    "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+    "domain": "theregister.com",
+    "points": 75,
+    "comments": 28,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50776982,
+    "title": "The need for at least a third mobile OS option",
+    "domain": "ovalerio.net",
+    "points": 421,
+    "comments": 372,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50778049,
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "domain": "openbridge.no",
+    "points": 465,
+    "comments": 109,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780204,
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "domain": "esa.int",
+    "points": 306,
+    "comments": 108,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50722008,
+    "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+    "domain": "sciencefocus.com",
+    "points": 430,
+    "comments": 72,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50716565,
+    "title": "How Hot Are Mitochondria?",
+    "domain": "matthewleighton.substack.com",
+    "points": 236,
+    "comments": 84,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50784058,
+    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "domain": "everstrike.io",
+    "points": 155,
+    "comments": 81,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785014,
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "domain": "dogatekin.com",
+    "points": 236,
+    "comments": 37,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "real-04",
+  "note": "all 21 real stories",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50784883,
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "domain": "tencent.ai",
+    "points": 578,
+    "comments": 218,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "domain": "hatchery.build",
+    "points": 499,
+    "comments": 152,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783703,
+    "title": "LLM UI Smells and How to Avoid Them",
+    "domain": "gist.github.com",
+    "points": 441,
+    "comments": 193,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780836,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "domain": "microsoft.ai",
+    "points": 387,
+    "comments": 118,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783316,
+    "title": "Local models are good enough now",
+    "domain": "potluria.com",
+    "points": 414,
+    "comments": 347,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785139,
+    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "domain": "cactuscompute.com",
+    "points": 36,
+    "comments": 9,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50784182,
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "domain": "twitter.com",
+    "points": 275,
+    "comments": 147,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785466,
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "domain": "blog.google",
+    "points": 53,
+    "comments": 12,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785564,
+    "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+    "domain": "opsh.dev",
+    "points": 17,
+    "comments": 10,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781297,
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "domain": "github.com",
+    "points": 376,
+    "comments": 122,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781892,
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "domain": "tldrdailynews.com",
+    "points": 266,
+    "comments": 126,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785772,
+    "title": "How fast can you break an elliptic curve?",
+    "domain": "ecdlp.live",
+    "points": 113,
+    "comments": 29,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781605,
+    "title": "Minisign 2 Is Here",
+    "domain": "00f.net",
+    "points": 180,
+    "comments": 20,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785118,
+    "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+    "domain": "theregister.com",
+    "points": 75,
+    "comments": 28,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50776982,
+    "title": "The need for at least a third mobile OS option",
+    "domain": "ovalerio.net",
+    "points": 421,
+    "comments": 372,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50778049,
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "domain": "openbridge.no",
+    "points": 465,
+    "comments": 109,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780204,
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "domain": "esa.int",
+    "points": 306,
+    "comments": 108,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50722008,
+    "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+    "domain": "sciencefocus.com",
+    "points": 430,
+    "comments": 72,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50716565,
+    "title": "How Hot Are Mitochondria?",
+    "domain": "matthewleighton.substack.com",
+    "points": 236,
+    "comments": 84,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50784058,
+    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "domain": "everstrike.io",
+    "points": 155,
+    "comments": 81,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785014,
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "domain": "dogatekin.com",
+    "points": 236,
+    "comments": 37,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "real-05",
+  "note": "security heavy",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50781297,
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "domain": "github.com",
+    "points": 376,
+    "comments": 122,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781892,
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "domain": "tldrdailynews.com",
+    "points": 266,
+    "comments": 126,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785772,
+    "title": "How fast can you break an elliptic curve?",
+    "domain": "ecdlp.live",
+    "points": 113,
+    "comments": 29,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781605,
+    "title": "Minisign 2 Is Here",
+    "domain": "00f.net",
+    "points": 180,
+    "comments": 20,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785118,
+    "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+    "domain": "theregister.com",
+    "points": 75,
+    "comments": 28,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "domain": "hatchery.build",
+    "points": 499,
+    "comments": 152,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "real-06",
+  "note": "ai heavy",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50784883,
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "domain": "tencent.ai",
+    "points": 578,
+    "comments": 218,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "domain": "hatchery.build",
+    "points": 499,
+    "comments": 152,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783703,
+    "title": "LLM UI Smells and How to Avoid Them",
+    "domain": "gist.github.com",
+    "points": 441,
+    "comments": 193,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780836,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "domain": "microsoft.ai",
+    "points": 387,
+    "comments": 118,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783316,
+    "title": "Local models are good enough now",
+    "domain": "potluria.com",
+    "points": 414,
+    "comments": 347,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785139,
+    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "domain": "cactuscompute.com",
+    "points": 36,
+    "comments": 9,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50784182,
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "domain": "twitter.com",
+    "points": 275,
+    "comments": 147,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785466,
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "domain": "blog.google",
+    "points": 53,
+    "comments": 12,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785564,
+    "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+    "domain": "opsh.dev",
+    "points": 17,
+    "comments": 10,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "real-07",
+  "note": "mixed 12, reversed order",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50785772,
+    "title": "How fast can you break an elliptic curve?",
+    "domain": "ecdlp.live",
+    "points": 113,
+    "comments": 29,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781892,
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "domain": "tldrdailynews.com",
+    "points": 266,
+    "comments": 126,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50781297,
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "domain": "github.com",
+    "points": 376,
+    "comments": 122,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785564,
+    "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+    "domain": "opsh.dev",
+    "points": 17,
+    "comments": 10,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785466,
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "domain": "blog.google",
+    "points": 53,
+    "comments": 12,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50784182,
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "domain": "twitter.com",
+    "points": 275,
+    "comments": 147,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785139,
+    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "domain": "cactuscompute.com",
+    "points": 36,
+    "comments": 9,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783316,
+    "title": "Local models are good enough now",
+    "domain": "potluria.com",
+    "points": 414,
+    "comments": 347,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780836,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "domain": "microsoft.ai",
+    "points": 387,
+    "comments": 118,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783703,
+    "title": "LLM UI Smells and How to Avoid Them",
+    "domain": "gist.github.com",
+    "points": 441,
+    "comments": 193,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "domain": "hatchery.build",
+    "points": 499,
+    "comments": 152,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50784883,
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "domain": "tencent.ai",
+    "points": 578,
+    "comments": 218,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "real-08",
+  "note": "low-signal stories only",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50722008,
+    "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+    "domain": "sciencefocus.com",
+    "points": 430,
+    "comments": 72,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50716565,
+    "title": "How Hot Are Mitochondria?",
+    "domain": "matthewleighton.substack.com",
+    "points": 236,
+    "comments": 84,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50784058,
+    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "domain": "everstrike.io",
+    "points": 155,
+    "comments": 81,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785014,
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "domain": "dogatekin.com",
+    "points": 236,
+    "comments": 37,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50776982,
+    "title": "The need for at least a third mobile OS option",
+    "domain": "ovalerio.net",
+    "points": 421,
+    "comments": 372,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50778049,
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "domain": "openbridge.no",
+    "points": 465,
+    "comments": 109,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "synthetic-tiny",
+  "note": "only 3 stories",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50784883,
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "domain": "tencent.ai",
+    "points": 578,
+    "comments": 218,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "domain": "hatchery.build",
+    "points": 499,
+    "comments": 152,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783703,
+    "title": "LLM UI Smells and How to Avoid Them",
+    "domain": "gist.github.com",
+    "points": 441,
+    "comments": 193,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "synthetic-long-title",
+  "note": "one 300+ character title",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50784883,
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "domain": "tencent.ai",
+    "points": 578,
+    "comments": 218,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "domain": "hatchery.build",
+    "points": 499,
+    "comments": 152,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783703,
+    "title": "LLM UI Smells and How to Avoid Them",
+    "domain": "gist.github.com",
+    "points": 441,
+    "comments": 193,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780836,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "domain": "microsoft.ai",
+    "points": 387,
+    "comments": 118,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783316,
+    "title": "Local models are good enough now",
+    "domain": "potluria.com",
+    "points": 414,
+    "comments": 347,
+    "when": "Dec 1"
+   },
+   {
+    "id": 90000001,
+    "title": "Show HN: A very long title that keeps going and going about a distributed event-sourced multi-tenant streaming analytics platform with pluggable storage backends, A very long title that keeps going and going about a distributed event-sourced multi-tenant streaming analytics platform with pluggable storage backends, and more",
+    "domain": "example.com",
+    "points": 410,
+    "comments": 120,
+    "when": "Dec 2"
+   }
+  ]
+ },
+ {
+  "name": "synthetic-non-english",
+  "note": "non-English titles",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 90000002,
+    "title": "Warum wir unsere Datenbank von Postgres zu SQLite migriert haben",
+    "domain": "example.de",
+    "points": 520,
+    "comments": 310,
+    "when": "Dec 1"
+   },
+   {
+    "id": 90000003,
+    "title": "Cómo reducimos la latencia de nuestro modelo de lenguaje a la mitad",
+    "domain": "example.es",
+    "points": 390,
+    "comments": 88,
+    "when": "Dec 2"
+   },
+   {
+    "id": 90000004,
+    "title": "日本語の音声認識モデルの新しいベンチマーク結果",
+    "domain": "example.jp",
+    "points": 260,
+    "comments": 41,
+    "when": "Dec 3"
+   },
+   {
+    "id": 90000005,
+    "title": "Pourquoi l'authentification post-quantique arrive plus vite que prévu",
+    "domain": "example.fr",
+    "points": 330,
+    "comments": 97,
+    "when": "Dec 3"
+   },
+   {
+    "id": 50784883,
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "domain": "tencent.ai",
+    "points": 578,
+    "comments": 218,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "domain": "hatchery.build",
+    "points": 499,
+    "comments": 152,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783703,
+    "title": "LLM UI Smells and How to Avoid Them",
+    "domain": "gist.github.com",
+    "points": 441,
+    "comments": 193,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780836,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "domain": "microsoft.ai",
+    "points": 387,
+    "comments": 118,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "synthetic-duplicates",
+  "note": "near-duplicate stories with different ids",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 50784883,
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "domain": "tencent.ai",
+    "points": 578,
+    "comments": 218,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "domain": "hatchery.build",
+    "points": 499,
+    "comments": 152,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783703,
+    "title": "LLM UI Smells and How to Avoid Them",
+    "domain": "gist.github.com",
+    "points": 441,
+    "comments": 193,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780836,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "domain": "microsoft.ai",
+    "points": 387,
+    "comments": 118,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783316,
+    "title": "Local models are good enough now",
+    "domain": "potluria.com",
+    "points": 414,
+    "comments": 347,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50785139,
+    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "domain": "cactuscompute.com",
+    "points": 36,
+    "comments": 9,
+    "when": "Dec 1"
+   },
+   {
+    "id": 90000006,
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 (mirror)",
+    "domain": "github.com",
+    "points": 376,
+    "comments": 122,
+    "when": "Dec 1"
+   },
+   {
+    "id": 90000007,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition - discussion",
+    "domain": "microsoft.ai",
+    "points": 387,
+    "comments": 118,
+    "when": "Dec 1"
+   },
+   {
+    "id": 90000008,
+    "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+    "domain": "tencent.ai",
+    "points": 578,
+    "comments": 218,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "synthetic-special-chars",
+  "note": "quotes, backslashes, braces, emoji in titles",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 90000009,
+    "title": "Why \"JSON.parse('{}')\" fails on {\"a\":1,} and how to fix it \\o/",
+    "domain": "example.dev",
+    "points": 300,
+    "comments": 90,
+    "when": "Dec 1"
+   },
+   {
+    "id": 90000010,
+    "title": "Show HN: A tiny {template} engine in 40 lines 🚀",
+    "domain": "example.dev",
+    "points": 210,
+    "comments": 30,
+    "when": "Dec 2"
+   },
+   {
+    "id": 90000011,
+    "title": "Ask HN: What's your \"boring tech\" stack in 2026?",
+    "domain": "news.ycombinator.com",
+    "points": 480,
+    "comments": 400,
+    "when": "Dec 3"
+   },
+   {
+    "id": 50779419,
+    "title": "The bitter lesson for agent memory",
+    "domain": "hatchery.build",
+    "points": 499,
+    "comments": 152,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783703,
+    "title": "LLM UI Smells and How to Avoid Them",
+    "domain": "gist.github.com",
+    "points": 441,
+    "comments": 193,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780836,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "domain": "microsoft.ai",
+    "points": 387,
+    "comments": 118,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50783316,
+    "title": "Local models are good enough now",
+    "domain": "potluria.com",
+    "points": 414,
+    "comments": 347,
+    "when": "Dec 1"
+   }
+  ]
+ },
+ {
+  "name": "synthetic-no-signal",
+  "note": "ambiguous titles with no clear category",
+  "period": "1 week",
+  "stories": [
+   {
+    "id": 90000012,
+    "title": "Notes",
+    "domain": "example.com",
+    "points": 150,
+    "comments": 3,
+    "when": "Dec 1"
+   },
+   {
+    "id": 90000013,
+    "title": "Update",
+    "domain": "example.org",
+    "points": 140,
+    "comments": 5,
+    "when": "Dec 2"
+   },
+   {
+    "id": 90000014,
+    "title": "Thoughts on the thing",
+    "domain": "example.net",
+    "points": 130,
+    "comments": 9,
+    "when": "Dec 3"
+   },
+   {
+    "id": 90000015,
+    "title": "It is finally here",
+    "domain": "example.io",
+    "points": 200,
+    "comments": 44,
+    "when": "Dec 3"
+   },
+   {
+    "id": 50776982,
+    "title": "The need for at least a third mobile OS option",
+    "domain": "ovalerio.net",
+    "points": 421,
+    "comments": 372,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50778049,
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "domain": "openbridge.no",
+    "points": 465,
+    "comments": 109,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50780204,
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "domain": "esa.int",
+    "points": 306,
+    "comments": 108,
+    "when": "Dec 1"
+   },
+   {
+    "id": 50722008,
+    "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+    "domain": "sciencefocus.com",
+    "points": 430,
+    "comments": 72,
+    "when": "Dec 1"
+   }
+  ]
+ }
+]

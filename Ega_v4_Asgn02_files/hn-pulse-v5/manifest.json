@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "HN Pulse v5",
+  "version": "5.0.0",
+  "description": "HN briefing dashboard with streaming, schema-validated JSON, retry, and a two-model evaluation page.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://hn.algolia.com/*",
+    "https://api.anthropic.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open HN Pulse",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

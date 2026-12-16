@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HN Pulse Settings</title>
+<link rel="stylesheet" href="dashboard.css">
+<style>.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}body.opt h2{margin-top:26px}</style>
+</head>
+<body class="opt">
+<h1>HN Pulse Settings</h1>
+<div class="mu">Keys stay in this browser (chrome.storage.local) and are sent only to the matching provider.</div>
+
+<h2>Gemini</h2>
+<label for="gk">Gemini API key</label><input id="gk" type="password" autocomplete="off" placeholder="AIza...">
+<label for="gm">Gemini model ID</label><input id="gm" type="text" placeholder="gemini-3.8-flash">
+<label for="gx">Optional extra generationConfig (JSON)</label><input id="gx" type="text" placeholder='e.g. {"thinkingConfig":{"thinkingBudget":0}}'>
+<div class="mu">Use this to keep thinking settings identical across models. Leave empty to use the model default.</div>
+
+<h2>Claude</h2>
+<label for="ck">Anthropic API key</label><input id="ck" type="password" autocomplete="off" placeholder="sk-ant-...">
+<label for="cm">Claude model ID</label><input id="cm" type="text" placeholder="claude-haiku-5-5">
+
+<label for="cx">Optional extra Claude request fields (JSON)</label><input id="cx" type="text" placeholder='default: {"thinking":{"type":"disabled"}}'>
+<div class="mu">Haiku 5.5 uses adaptive thinking by default, which costs tokens and time. Leave empty to turn it off. To allow it: {"thinking":{"type":"adaptive"},"output_config":{"effort":"low"}}</div>
+
+<h2>Limits</h2>
+<label for="mt">Max output tokens per call</label><input id="mt" type="number" min="1000" step="1000" placeholder="16000">
+
+<h2>Prices (USD per 1 million tokens)</h2>
+<div class="mu">Copy from each provider’s pricing page and record the date. Used for the cost column.</div>
+<div class="two">
+  <div><label for="gpi">Gemini input</label><input id="gpi" type="number" step="any"></div>
+  <div><label for="gpo">Gemini output</label><input id="gpo" type="number" step="any"></div>
+  <div><label for="cpi">Claude input</label><input id="cpi" type="number" step="any"></div>
+  <div><label for="cpo">Claude output</label><input id="cpo" type="number" step="any"></div>
+</div>
+<label for="pd">Price date</label><input id="pd" type="text" placeholder="e.g. 2026-12-16">
+
+<p><button class="btn" id="save">Save</button> <span class="mu" id="msg"></span></p>
+<script type="module" src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Pulse Eval</title>
+<link rel="stylesheet" href="dashboard.css">
+<style>pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px;font-size:12px;overflow-x:auto}</style>
+</head>
+<body>
+<main>
+<header class="hero"><div><h1>HN Pulse Eval</h1><div class="mu">Runs the frozen task set on both models with identical settings and builds the results table.</div></div>
+<div class="actions"><a class="btn g" href="dashboard.html">Dashboard</a><button class="btn g" id="cfg">Settings</button></div></header>
+
+<div class="box">
+  <h3>Configurations to run</h3>
+  <div class="chips">
+    <label class="chk"><input type="checkbox" id="c-g" checked> Gemini (prompt + validator)</label>
+    <label class="chk"><input type="checkbox" id="c-c" checked> Claude (prompt + validator)</label>
+    <label class="chk"><input type="checkbox" id="c-gn"> Gemini native schema mode</label>
+    <label class="chk"><input type="checkbox" id="c-s"> Stress test: force a bad first reply (both models)</label>
+  </div>
+  <div class="bar">
+    <label class="chk">Delay between calls (ms) <input id="delay" type="number" value="1500" min="0" step="500" style="width:90px"></label>
+    <label class="chk">Fixtures <input id="nfix" type="number" value="14" min="1" max="14" style="width:70px"></label>
+    <button class="btn" id="run">Run evaluation</button>
+    <button class="btn g" id="stop" disabled>Stop</button>
+  </div>
+  <div class="mu" id="info"></div>
+</div>
+<div class="status" id="status" hidden></div>
+
+<h2>Results</h2>
+<div class="box sw"><table id="res"></table></div>
+<h2>Per-fixture detail</h2>
+<div class="box sw"><table id="det"></table></div>
+
+<h2>RESULTS.md</h2>
+<div class="bar"><button class="btn g" id="dl" disabled>Download RESULTS.md</button><button class="btn g" id="dj" disabled>Download history JSON (results-raw.json)</button><button class="btn g" id="cp" disabled>Copy markdown</button></div>
+<pre id="md">Run the evaluation to generate the table.</pre>
+</main>
+<script type="module" src="eval.js"></script>
+</body>
+</html>

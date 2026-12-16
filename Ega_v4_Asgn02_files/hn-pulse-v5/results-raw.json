@@ -1,0 +1,305 @@
+{
+  "format": "hn-pulse-eval-history",
+  "version": 1,
+  "exported": "2026-12-16T19:09:58.269Z",
+  "runs": [
+    {
+      "date": "2026-12-16T18:38:55.958Z",
+      "id": "run-2026-12-16T18:38:55.958Z",
+      "rows": [
+        {
+          "cost": 0.00141125,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-01",
+          "inTok": 827,
+          "mode": "prompt+validator",
+          "model": "gemini-3.1-flash-lite",
+          "ok": true,
+          "outTok": 803,
+          "provider": "gemini",
+          "totalMs": 3264.2999999523163,
+          "ttftMs": 894,
+          "usedRetry": false,
+          "validFirstTry": true
+        },
+        {
+          "cost": 0.0007315,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-01",
+          "inTok": 1220,
+          "mode": "prompt+validator",
+          "model": "claude-haiku-5-5",
+          "ok": true,
+          "outTok": 1219,
+          "provider": "claude",
+          "totalMs": 6107.699999928474,
+          "ttftMs": 847.8999999761581,
+          "usedRetry": false,
+          "validFirstTry": true
+        },
+        {
+          "cost": 0.001359,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-02",
+          "inTok": 828,
+          "mode": "prompt+validator",
+          "model": "gemini-3.1-flash-lite",
+          "ok": true,
+          "outTok": 768,
+          "provider": "gemini",
+          "totalMs": 3111.2999999523163,
+          "ttftMs": 688.5,
+          "usedRetry": false,
+          "validFirstTry": true
+        },
+        {
+          "cost": 0.0007892,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-02",
+          "inTok": 1222,
+          "mode": "prompt+validator",
+          "model": "claude-haiku-5-5",
+          "ok": true,
+          "outTok": 1334,
+          "provider": "claude",
+          "totalMs": 6001.700000047684,
+          "ttftMs": 585.2000000476837,
+          "usedRetry": false,
+          "validFirstTry": true
+        },
+        {
+          "cost": 0.00145225,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-03",
+          "inTok": 817,
+          "mode": "prompt+validator",
+          "model": "gemini-3.1-flash-lite",
+          "ok": true,
+          "outTok": 832,
+          "provider": "gemini",
+          "totalMs": 3308.3000000715256,
+          "ttftMs": 923.8000000715256,
+          "usedRetry": false,
+          "validFirstTry": true
+        }
+      ],
+      "setup": {
+        "claudeExtra": "",
+        "claudeModel": "claude-haiku-5-5",
+        "geminiExtra": "",
+        "geminiModel": "gemini-3.1-flash-lite",
+        "maxTokens": 16000,
+        "partial": true,
+        "priceDate": "2026-12-16",
+        "prices": {
+          "claude": [
+            "0.10",
+            "0.50"
+          ],
+          "gemini": [
+            "0.25",
+            "1.50"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-16T18:55:50.306Z",
+      "id": "run-2026-12-16T18:55:50.306Z",
+      "rows": [
+        {
+          "cost": 0.00141125,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-01",
+          "inTok": 827,
+          "mode": "prompt+validator",
+          "model": "gemini-3.1-flash-lite",
+          "ok": true,
+          "outTok": 803,
+          "provider": "gemini",
+          "totalMs": 2998.100000023842,
+          "ttftMs": 521.7000000476837,
+          "usedRetry": false,
+          "validFirstTry": true
+        },
+        {
+          "cost": 0.000768,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-01",
+          "inTok": 1220,
+          "mode": "prompt+validator",
+          "model": "claude-haiku-5-5",
+          "ok": true,
+          "outTok": 1292,
+          "provider": "claude",
+          "totalMs": 6058.899999976158,
+          "ttftMs": 936.5,
+          "usedRetry": false,
+          "validFirstTry": true
+        },
+        {
+          "cost": 0.001359,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-02",
+          "inTok": 828,
+          "mode": "prompt+validator",
+          "model": "gemini-3.1-flash-lite",
+          "ok": true,
+          "outTok": 768,
+          "provider": "gemini",
+          "totalMs": 2917.899999976158,
+          "ttftMs": 529.3999999761581,
+          "usedRetry": false,
+          "validFirstTry": true
+        },
+        {
+          "cost": 0.0007917,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-02",
+          "inTok": 1222,
+          "mode": "prompt+validator",
+          "model": "claude-haiku-5-5",
+          "ok": true,
+          "outTok": 1339,
+          "provider": "claude",
+          "totalMs": 6186.100000023842,
+          "ttftMs": 662.9000000953674,
+          "usedRetry": false,
+          "validFirstTry": true
+        }
+      ],
+      "setup": {
+        "claudeExtra": "",
+        "claudeModel": "claude-haiku-5-5",
+        "geminiExtra": "",
+        "geminiModel": "gemini-3.1-flash-lite",
+        "maxTokens": 16000,
+        "partial": true,
+        "priceDate": "2026-12-16",
+        "prices": {
+          "claude": [
+            "0.10",
+            "0.50"
+          ],
+          "gemini": [
+            "0.25",
+            "1.50"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-16T19:08:43.473Z",
+      "id": "run-2026-12-16T19:08:43.473Z",
+      "rows": [
+        {
+          "cost": 0.00141125,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-01",
+          "inTok": 827,
+          "mode": "prompt+validator",
+          "model": "gemini-3.1-flash-lite",
+          "ok": true,
+          "outTok": 803,
+          "provider": "gemini",
+          "totalMs": 3061.600000023842,
+          "ttftMs": 631.9000000953674,
+          "usedRetry": false,
+          "validFirstTry": true
+        },
+        {
+          "cost": 0.000799,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-01",
+          "inTok": 1220,
+          "mode": "prompt+validator",
+          "model": "claude-haiku-5-5",
+          "ok": true,
+          "outTok": 1354,
+          "provider": "claude",
+          "totalMs": 6375.700000047684,
+          "ttftMs": 625.5,
+          "usedRetry": false,
+          "validFirstTry": true
+        },
+        {
+          "cost": 0.001359,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [],
+          "fixture": "real-02",
+          "inTok": 828,
+          "mode": "prompt+validator",
+          "model": "gemini-3.1-flash-lite",
+          "ok": true,
+          "outTok": 768,
+          "provider": "gemini",
+          "totalMs": 2521.7000000476837,
+          "ttftMs": 491.5,
+          "usedRetry": false,
+          "validFirstTry": true
+        },
+        {
+          "cost": 0.0016657,
+          "count": 10,
+          "errors": [],
+          "firstErrors": [
+            "stories[2].s must be a non-empty string of at most 30 characters."
+          ],
+          "fixture": "real-02",
+          "inTok": 3802,
+          "mode": "prompt+validator",
+          "model": "claude-haiku-5-5",
+          "ok": true,
+          "outTok": 2571,
+          "provider": "claude",
+          "totalMs": 10222.5,
+          "ttftMs": 600.1000000238419,
+          "usedRetry": true,
+          "validFirstTry": false
+        }
+      ],
+      "setup": {
+        "claudeExtra": "",
+        "claudeModel": "claude-haiku-5-5",
+        "geminiExtra": "",
+        "geminiModel": "gemini-3.1-flash-lite",
+        "maxTokens": 16000,
+        "partial": true,
+        "priceDate": "2026-12-16",
+        "prices": {
+          "claude": [
+            "0.10",
+            "0.50"
+          ],
+          "gemini": [
+            "0.25",
+            "1.50"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "HN Pulse v4",
+  "version": "4.0.0",
+  "description": "Briefing dashboard for Hacker News: 1 week to 12 months, AI classification, clickable charts, personal focus, and a 1.25x audio summary.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://hn.algolia.com/*",
+    "https://api.anthropic.com/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Open HN Pulse",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "options_page": "options.html",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}
