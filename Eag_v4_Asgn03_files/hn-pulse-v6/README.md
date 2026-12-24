@@ -236,3 +236,6 @@ Earlier assignments still work: the dashboard (v1–v4) and schema-validated JSO
 - arXiv allows one request per 3 s, so research tasks are slow by design.
 - Gemini 3.1 Flash-Lite is a small model. If it picks the wrong tool, the error messages and the visible chain make that easy to see. Try a larger model in Settings for harder tasks.
 - Watches and the weekly digest run only while Chrome is open.
+
+## Eval results
+<img width="1496" height="967" alt="HN_V6" src="https://github.com/user-attachments/assets/184df26e-6d37-4d63-ab65-d813e03f1d64" />
