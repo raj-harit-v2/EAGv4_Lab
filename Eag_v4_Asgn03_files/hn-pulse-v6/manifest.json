@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "HN Pulse Agent v6",
+  "version": "6.1.5",
+  "description": "HN briefing dashboard plus a tool-using research agent (Hacker News, arXiv, Hugging Face, calculator, Telegram) with a visible reasoning chain.",
+  "permissions": ["storage", "alarms", "notifications"],
+  "host_permissions": [
+    "https://hn.algolia.com/*",
+    "https://export.arxiv.org/*",
+    "https://huggingface.co/*",
+    "https://api.telegram.org/*",
+    "https://api.anthropic.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": {
+    "default_title": "Open HN Pulse",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "options_page": "options.html",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

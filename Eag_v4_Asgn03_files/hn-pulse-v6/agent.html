@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Pulse Agent</title>
+<link rel="stylesheet" href="dashboard.css">
+<link rel="stylesheet" href="agent.css">
+</head>
+<body>
+<main>
+<header class="hero">
+  <div>
+    <h1>HN Pulse Agent <span class="mu" id="ver"></span></h1>
+    <div class="mu">Ask a question. The agent decides which tools to call, you see every step, and the answer is checked against the tool results.</div>
+  </div>
+  <div class="actions">
+    <a class="btn g" href="dashboard.html">Dashboard</a>
+    <a class="btn g" href="eval.html" target="_blank" rel="noopener">Eval</a>
+    <button class="btn g" id="cfg">Settings</button>
+  </div>
+</header>
+
+<div class="split">
+<div class="left">
+<div class="box">
+  <label class="mu" for="task">Task</label>
+  <textarea id="task" rows="3" placeholder="e.g. What share of Hacker News stories in the last 30 days mention AI, compared with the previous 30 days?"></textarea>
+  <div class="chips" id="presets" aria-label="Example tasks"></div>
+  <div class="bar">
+    <select id="prov" aria-label="Model"></select>
+    <button class="btn" id="run">Run agent</button>
+    <button class="btn g" id="stop" hidden>Stop</button>
+    <span class="mu" id="meta"></span>
+  </div>
+  <div class="mu" id="toolsline"></div>
+</div>
+
+<h2>Saved runs</h2>
+<div class="bar">
+  <button class="btn g" id="dlall" disabled>Download all run logs (JSON)</button>
+  <button class="btn g" id="clr" disabled>Clear saved runs</button>
+</div>
+<div id="runs"></div>
+
+<h2>Weekly Telegram digest</h2>
+<div class="box digest">
+  <div class="swrow">
+    <label class="switch" title="Turn the automatic weekly digest on or off"><input type="checkbox" id="wd" aria-label="Automatic weekly digest"><span class="slider"></span></label>
+    <b>Send me a digest on Telegram every week</b>
+    <span class="mu" id="wdstate"></span>
+  </div>
+  <div class="bar">
+    <select id="wdday" aria-label="Day"></select>
+    <select id="wdhour" aria-label="Hour"></select>
+    <input id="wdtopic" placeholder="Topic for the share line, e.g. AI" aria-label="Digest topic" maxlength="40">
+    <button class="btn g" id="wdnow">Send now</button>
+  </div>
+  <div class="mu" id="wdstat"></div>
+  <div class="mu">Top 5 stories of the week, story volume change, and the topic's share. Built from data, no AI cost, sent only while Chrome is open (a missed digest is sent when Chrome next starts).</div>
+</div>
+
+<h2>Background watches</h2>
+<div class="mu">Created by the agent after you approve. Checked by the extension in the background; alerts go to Telegram or a Chrome notification.</div>
+<div id="watches"></div>
+</div>
+<aside class="panel" id="panel" aria-label="Results and step-by-step breakdown">
+  <h2 class="ph">Results <span class="mu hint">(answer, calculation breakdown, every step)</span></h2>
+  <div class="mu" id="pempty">Run a task and the answer, the breakdown of every calculation and each reasoning step appear here.</div>
+  <div id="final"></div>
+  <div id="calcs"></div>
+  <div id="live" class="live" hidden></div>
+  <h3 id="th" hidden>Reasoning chain</h3>
+  <div id="trace" aria-live="polite"></div>
+  <details id="stats" hidden><summary class="mu">LLM call details (tokens and time per call)</summary><div id="statsbody"></div></details>
+</aside>
+</div>
+</main>
+<script type="module" src="agent.js"></script>
+</body>
+</html>

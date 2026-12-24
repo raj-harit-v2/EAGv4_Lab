@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Pulse v6</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<main>
+<header class="hero">
+  <div>
+    <h1>HN Pulse</h1>
+    <div class="mu" id="sub">Loading…</div>
+  </div>
+  <div class="actions">
+    <button class="usd" id="usd" title="Eval results: model comparison charts" aria-label="Open eval results">$</button>
+    <button class="btn g" id="rf" title="Fetch and analyze again">Refresh</button>
+    <a class="btn" href="agent.html">Agent</a>
+    <a class="btn g" href="eval.html" target="_blank" rel="noopener">Eval</a>
+    <button class="btn g" id="cfg">Settings</button>
+  </div>
+</header>
+
+<div class="bar">
+  <select id="per" aria-label="Time period">
+    <option value="w1">1 week</option>
+    <option value="m1">1 month</option>
+    <option value="m3">3 months</option>
+    <option value="m6">6 months</option>
+    <option value="m12">12 months</option>
+  </select>
+  <select id="mdl" aria-label="Model"><option value="gemini">Gemini</option><option value="claude">Claude</option></select>
+  <label class="chk"><input type="checkbox" id="nat"> Gemini native schema</label>
+  <label class="chk"><input type="checkbox" id="brk"> Test retry</label>
+  <button class="btn g" id="au" aria-label="Play concise audio summary at 1.25 times speed">🔊 Summary · 1.25×</button>
+  <input id="q" placeholder="Search titles, domains…" aria-label="Search">
+  <input id="f" placeholder="My focus: e.g. agents, post-quantum, local LLMs" aria-label="My focus">
+  <button class="btn" id="fa">Apply focus</button>
+  <button class="btn g" id="rs">Reset</button>
+</div>
+<div class="mu" id="fm"></div>
+<div class="banner" id="banner" hidden></div>
+<div class="status" id="status" hidden></div>
+<div class="badge" id="vb" hidden></div>
+<div class="box" id="sm" hidden></div>
+
+<div class="chips" id="themes" aria-label="Themes"></div>
+<div class="chips" id="tiers" aria-label="Tier filter"></div>
+<div class="kpis" id="kpis"></div>
+
+<h2>Charts <span class="mu hint">(click a slice, dot, bar or period)</span></h2>
+<div class="grid">
+  <div class="box"><h3>Attention share by category</h3><div id="donut"></div></div>
+  <div class="box"><h3>Points vs comments (right = contested)</h3><div id="scatter"></div></div>
+</div>
+<div class="grid" style="margin-top:10px">
+  <div class="box"><h3>Heat ranking (points + 0.5 × comments)</h3><div id="bars"></div></div>
+  <div class="box" id="trendbox"><h3>Topic × time heatmap <span class="mu hint">(red = hottest, green = coolest, grey = none; click a cell, row or column)</span></h3><div id="trend"></div></div>
+</div>
+
+<h2 id="lt">Briefing</h2>
+<div id="list"></div>
+<button class="btn g" id="more" hidden></button>
+
+<div id="mwbox" hidden>
+  <h2>Model watch <span class="mu hint" id="mwsub"></span></h2>
+  <div class="mu">Heat = HN attention (points + 0.5 × comments). Graph = heat per slice of the selected period. ▲ warming / ▼ cooling = recent half vs earlier half. Click a name to filter the briefing.</div>
+  <div class="mcards" id="mc"></div>
+  <div class="box sw"><table id="mw"></table></div>
+  <div class="mu">Specs and benchmarks aren’t in HN titles; open each link to verify.</div>
+</div>
+
+<div class="note">Classification, summaries and focus scores are written by Claude from titles, domains, points and comment counts only; articles are not opened. Verify details at the source before acting.</div>
+</main>
+<section class="ev" id="ev" role="dialog" aria-label="Eval results" hidden></section>
+<aside class="dr" id="dr" aria-label="Item details" aria-hidden="true"></aside>
+<script type="module" src="dashboard.js"></script>
+</body>
+</html>
