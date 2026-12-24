@@ -239,3 +239,8 @@ Earlier assignments still work: the dashboard (v1–v4) and schema-validated JSO
 
 ## Eval results
 <img width="1496" height="967" alt="HN_V6" src="https://github.com/user-attachments/assets/184df26e-6d37-4d63-ab65-d813e03f1d64" />
+
+## Full Screenshot
+<img width="2056" height="8462" alt="HN_v6_Agent" src="https://github.com/user-attachments/assets/7501f397-c015-4522-94d5-9c42bb38276b" />
+
+
